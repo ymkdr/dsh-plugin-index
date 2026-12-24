@@ -69,4 +69,4 @@ node scripts/build-index.mjs
 node --test test.mjs
 ```
 
-无需安装任何 npm 依赖，Node 22 即可。
+无需安装任何 npm 依赖，Node 22 即可。在 Windows 本机若遇到 `UNABLE_TO_VERIFY_LEAF_SIGNATURE`，改用 `node --use-system-ca scripts/build-index.mjs`（本次已验证）。
