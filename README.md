@@ -45,7 +45,7 @@ git tag v0.5.3
 git push origin v0.5.3
 ```
 
-3. 索引仓库的 `Refresh plugin index` 工作流每 15 分钟运行一次，也可以用 Actions 页的 **Run workflow** 立即运行。它会重新生成 `index.json` 并自动提交。
+3. 索引仓库的 `Refresh plugin index` 工作流每 15 分钟运行一次，也可以用 Actions 页的 **Run workflow** 立即运行。它会重新生成 `index.json` 并自动提交。GitHub Actions 的定时任务可能有队列延迟；仓库长期无活动时计划任务也可能被 GitHub 暂停，此时手动运行一次即可恢复。
 
 一个 tag 会被收录，当且仅当：
 
