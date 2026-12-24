@@ -1,0 +1,16 @@
+{
+  "author": "ymkdr",
+  "title": {
+    "en": "ymkdr's DSH plugins",
+    "zh": "ymkdr 的 DSH 插件"
+  },
+  "description": {
+    "en": "Update index for ymkdr's public DeepSeek Harness plugins.",
+    "zh": "ymkdr 公开 DeepSeek Harness 插件的更新索引。"
+  },
+  "repositories": [
+    "ymkdr/dsh-visual-review",
+    "ymkdr/dsh-gpt-codex",
+    "ymkdr/dsh-cost-steward"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dsh-plugin-index",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Update index for ymkdr's public DSH plugins",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "test": "node --test test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
