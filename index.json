@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ymkdr's DSH plugins",
+    "zh": "ymkdr 的 DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-visual-review",
+      "title": {
+        "en": "UI delegation & review",
+        "zh": "UI 分工与视觉评审"
+      },
+      "description": {
+        "en": "Use /ui settings to choose configured DSH routes for implementation and review. Ask by default. Use /ui status to inspect targets. Project code may reach the chosen provider.",
+        "zh": "输入 /ui settings 查看官方与中转模型的分工设置。默认先建议再确认，/ui status 查看分工，/ui auto 自动委派。专员可能读取项目代码，主代理验收。"
+      },
+      "author": "ymkdr",
+      "homepage": "https://github.com/ymkdr/dsh-visual-review#readme",
+      "repository": {
+        "url": "https://github.com/ymkdr/dsh-visual-review"
+      },
+      "versions": [
+        {
+          "version": "0.5.5",
+          "publishTimestamp": 1798118845,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ymkdr/dsh-visual-review",
+            "commit": "4fec2414cc3ace8b235072c8d3c0483eff4a6696"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        },
+        {
+          "version": "0.5.4",
+          "publishTimestamp": 1797749594,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ymkdr/dsh-visual-review",
+            "commit": "0979bda1b780d2bf1b67008abf4cbc4494292a36"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ],
+      "icon": "https://raw.githubusercontent.com/ymkdr/dsh-visual-review/4fec2414cc3ace8b235072c8d3c0483eff4a6696/icon.svg"
+    },
+    {
+      "name": "@local/dsh-gpt-codex",
+      "title": {
+        "en": "Model-driven GPT prompt adaptation",
+        "zh": "GPT 按模型提示词适配"
+      },
+      "description": {
+        "en": "Adds a Codex-style execution contract only when the selected model is GPT, and withdraws it for DeepSeek or Grok. Prompt-only; no provider or existing model changes.",
+        "zh": "按当前模型自动注入或撤回 Codex 风格执行契约。只改提示词，不新增 provider，不改 s-api 模型配置。"
+      },
+      "author": "ymkdr",
+      "homepage": "https://github.com/ymkdr/dsh-gpt-codex#readme",
+      "repository": {
+        "url": "https://github.com/ymkdr/dsh-gpt-codex"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798118845,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ymkdr/dsh-gpt-codex",
+            "commit": "dc1c9d515df39d70c1ed00d4b00c10ff08f8ef44"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ],
+      "icon": "https://raw.githubusercontent.com/ymkdr/dsh-gpt-codex/dc1c9d515df39d70c1ed00d4b00c10ff08f8ef44/icon.svg"
+    },
+    {
+      "name": "dsh-cost-steward",
+      "title": {
+        "en": "Cost steward",
+        "zh": "省流管家"
+      },
+      "description": {
+        "en": "Chooses reasoning effort from the task; asks for delivery depth when unclear; trims avoidable tool calls.",
+        "zh": "按任务自动选择推理强度；在交付要求不明确时先询问；尽量减少不必要的工具调用。"
+      },
+      "author": "ymkdr",
+      "homepage": "https://github.com/ymkdr/dsh-cost-steward#readme",
+      "repository": {
+        "url": "https://github.com/ymkdr/dsh-cost-steward"
+      },
+      "versions": [
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1798118845,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ymkdr/dsh-cost-steward",
+            "commit": "4ab064f4b4ff998f1e33e86efec688b4f2644f4b"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ],
+      "icon": "https://raw.githubusercontent.com/ymkdr/dsh-cost-steward/4ab064f4b4ff998f1e33e86efec688b4f2644f4b/icon.svg"
+    }
+  ],
+  "description": {
+    "en": "Update index for ymkdr's public DeepSeek Harness plugins.",
+    "zh": "ymkdr 公开 DeepSeek Harness 插件的更新索引。"
+  }
+}
